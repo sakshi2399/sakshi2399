@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi there 👋 I'm Sakshi
 
-<!--
-**sakshi2399/sakshi2399** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a **Data Engineer / Analytics Engineer** with 3+ years of experience building scalable data pipelines, analytical datasets, and business-driven dashboards. I enjoy working at the intersection of **data engineering, analytics, and product**, turning raw data into reliable insights.
 
-Here are some ideas to get you started:
+- 🔭 Currently working on end-to-end data projects using **Python, SQL, Spark, and cloud platforms**
+- 🌱 Actively learning advanced **data modeling, system design, and distributed systems**
+- 🧠 Strong background in **ETL pipelines, data quality, analytics engineering, and stakeholder collaboration**
+- 👯 Open to collaborating on **data engineering, analytics, or open-source projects**
+- 💼 **Actively seeking full-time opportunities** in **Data Engineering, Analytics Engineering, or Data Analyst** roles
+- 📫 Reach me at: **[sakshikhose@arizona.edu/sakshikhose2399@gmail.com]** | **[https://www.linkedin.com/in/sakshikhose/]**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+⚡ Fun fact: I love breaking down complex systems into simple, scalable solutions.
+
+Thanks for stopping by! 😊
